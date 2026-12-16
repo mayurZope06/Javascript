@@ -40,7 +40,7 @@ buttons.forEach(function (button) {
 
 ```javascript
 const form = document.querySelector('form');
-// this usecase will give you empty
+// this usecase will give you empty // so write this in callback
 // const height = parseInt(document.querySelector('#height').value)
 
 form.addEventListener('submit', function (e) {

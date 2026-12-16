@@ -94,7 +94,8 @@ setInterval(function () {
 
 ```javascript
 
-let randomNumber = parseInt(Math.random() * 100 + 1);
+let randomNumber = parseInt(Math.random() * 100 + 1); // *10 jump 1 no. means 1 decimal shift
+// 0 to 99 then *100 and for 1 to 100 do +1
 
 const submit = document.querySelector('#subt');
 const userInput = document.querySelector('#guessField');

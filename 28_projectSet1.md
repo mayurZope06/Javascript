@@ -75,7 +75,7 @@ form.addEventListener('submit', function (e) {
 ## project 3 solution code
 
 ```javascript
-const clock = document.getElementById('clock');
+const clock = document.getElementById('clock'); // or documet.querySelector() as shown below
 // const clock = document.querySelector('#clock')
 
 setInterval(function () {

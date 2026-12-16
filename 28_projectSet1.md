@@ -18,7 +18,7 @@ buttons.forEach(function (button) {
     console.log(e);
     console.log(e.target);
     if (e.target.id === 'grey') {
-      body.style.backgroundColor = e.target.id;
+      body.style.backgroundColor = e.target.id; // we can hardcode here = 'grey' but for best practice use e.target.id beacuse it also contains same grey as id
     }
     if (e.target.id === 'white') {
       body.style.backgroundColor = e.target.id;

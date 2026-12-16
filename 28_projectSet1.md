@@ -78,6 +78,8 @@ form.addEventListener('submit', function (e) {
 const clock = document.getElementById('clock'); // or documet.querySelector() as shown below
 // const clock = document.querySelector('#clock')
 
+// syntax - setInterval(function() {}, 1000}; // 1 sec ~ 1000 ms
+
 setInterval(function () {
   let date = new Date();
   // console.log(date.toLocaleTimeString());
